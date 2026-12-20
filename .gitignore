@@ -1,0 +1,22 @@
+# Local configuration and credentials
+.env
+.env.*
+.aws/
+.codex/
+.agents/
+*.pem
+*.key
+
+# Private documents and local previews
+*.pdf
+*.docx
+*.zip
+*.png
+*.html
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*~

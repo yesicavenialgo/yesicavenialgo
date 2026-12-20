@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 202" role="img" aria-labelledby="title">
+  <title id="title">Yésica Venialgo · Full Stack Developer</title>
+  <rect width="960" height="202" rx="20" fill="#85CED1"/>
+  <defs>
+    <path id="wave" d="M565 230 C720 230 665 8 814 69 S988 54 1010 -60"/>
+  </defs>
+  <g fill="none" stroke="#104052" stroke-width="2">
+    <use href="#wave" y="-55"/>
+    <use href="#wave" y="-44"/>
+    <use href="#wave" y="-33"/>
+    <use href="#wave" y="-22"/>
+    <use href="#wave" y="-11"/>
+    <use href="#wave"/>
+    <use href="#wave" y="11"/>
+    <use href="#wave" y="22"/>
+    <use href="#wave" y="33"/>
+    <use href="#wave" y="44"/>
+    <use href="#wave" y="55"/>
+  </g>
+  <circle cx="815" cy="69" r="24" fill="#F8FFF4"/>
+  <g fill="#092F40">
+    <text x="46" y="104" font-family="Arial, sans-serif" font-size="65" font-weight="bold" letter-spacing="-2">Yésica Venialgo</text>
+    <text x="50" y="150" font-family="monospace" font-size="21" letter-spacing="3">FULL STACK DEVELOPER</text>
+  </g>
+</svg>

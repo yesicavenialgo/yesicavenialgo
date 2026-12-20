@@ -1,87 +1,75 @@
-<div align="center">
+<img src="./header.svg" width="100%" alt="Yésica Venialgo · Full Stack Developer" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A7EBF2,50:54ACBF,100:011C40&height=190&section=header&text=Y%C3%A9sica%20Venialgo&fontSize=50&fontColor=011C40&animation=fadeIn&fontAlignY=38" width="100%" />
+<h2>Hi, I’m Ye 👋</h2>
 
-<h3>Software Engineer · Frontend-focused Full-Stack</h3>
+<p>I’m a full-stack developer from La Plata, Argentina. For the past 3+ years, I’ve built web apps with React, Next.js, Django and PostgreSQL. I like to start with one question.</p>
 
-<p>Building thoughtful interfaces, reliable backends, and products that feel simple to use.</p>
+<blockquote><strong>“What do you still have to do by hand?”</strong></blockquote>
 
-<p>
-<a href="https://yesicavenialgo.com">Portfolio</a>
-&nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/yesicavenialgo/">LinkedIn</a>
-</p>
+<h2><img src="./assets/work.svg" width="30" align="absmiddle" alt="" /> &nbsp;What changed at work</h2>
 
-</div>
+<h3>Jefatura de Gabinete de Ministros · Argentina</h3>
+<p><em>Frontend to Full Stack Developer · Jan 2023 – May 2026</em></p>
 
-## About me
+<table>
+<tr><th align="left">Before</th><th align="left">After</th></tr>
+<tr><td width="35%">Manual SQL queries</td><td><strong>6 people</strong> could find and edit records themselves, with PDFs and images right there on screen.</td></tr>
+<tr><td>Cross-checking two systems by hand</td><td><strong>8 people</strong> could skip that step after our team of four developers connected the systems.</td></tr>
+</table>
 
-I’m a frontend-first full-stack developer from Argentina with 3+ years of experience building modern, user-centered interfaces.
+<p>I designed and built the records app, integrated REST APIs and WebSockets, and tested features with the people who used them.</p>
 
-I started with frontend development and gradually expanded into backend and infrastructure, which allows me to understand products from interface to deployment.
+<h3>Instituto Manuel Belgrano · City Bell</h3>
+<p><em>Freelance Web Developer · 2026</em></p>
 
-## Tech stack
+<p>I redesigned the school website around tasks like enrolling a student and finding the digital library. I integrated the enrollment forms and Google Sites library, added structured data for local search and optimized images for different screen sizes.</p>
 
-### Frontend
+<p><code>Astro</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Hostinger</code></p>
 
-🔹 Next.js · React · TypeScript · JavaScript · Tailwind CSS
+<h2><img src="./assets/projects.svg" width="30" align="absmiddle" alt="" /> &nbsp;Projects in five questions</h2>
 
-### Backend
+<h3>Stock Locales &nbsp; · &nbsp; In development</h3>
 
-🔹 Python · Django · Django REST Framework · Node.js · PostgreSQL
+<blockquote><strong>What happens when two people update the same item at once?</strong></blockquote>
 
-### Infrastructure & tools
+<p>I’m building an inventory tool for three stores. I added concurrency controls to prevent one update from overwriting another, plus a history of every change. Staff can search by product or SKU, with permissions set per store.</p>
 
-🔹 Docker · AWS · GitHub Actions · Redis · Playwright · MapLibre · n8n · Groq API
+<p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code></p>
 
-## Featured projects
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Buywise</h3>
+<p><strong>Is today’s deal really a deal?</strong></p>
+<p>I automated price collection so shoppers can compare stores, check price history and set alerts.</p>
+<code>Next.js</code> <code>Hono</code> <code>PostgreSQL</code>
+</td>
+<td width="50%" valign="top">
+<h3>Recursos IA Argentina</h3>
+<p><strong>Where can I learn AI for free?</strong></p>
+<p>I built a course directory where anyone can suggest a resource and moderators can review and publish it.</p>
+<code>Next.js</code> <code>Redux Toolkit</code> <code>Django REST Framework</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3>Real-time Chat</h3>
+<p><strong>What did I miss while I was away?</strong></p>
+<p>I built chat rooms with saved conversations, live presence and message reactions.</p>
+<code>Django Channels</code> <code>WebSockets</code> <code>Docker</code>
+</td>
+<td valign="top">
+<h3>Mappi · In development</h3>
+<p><strong>Where can we take the kids today?</strong></p>
+<p>I’m mapping places, events and activities for families in Buenos Aires.</p>
+<code>MapLibre</code> <code>PostGIS</code> <code>Redis</code> <code>n8n</code>
+</td>
+</tr>
+</table>
 
-### 🛒 Buywise
+<h2><img src="./assets/tools.svg" width="30" align="absmiddle" alt="" /> &nbsp;Inside my toolbox</h2>
 
-**PRODUCT · In development**
-
-A price comparison product that turns complex shopping data into clear comparisons, alerts, and AI-assisted recommendations.
-
-`Next.js` `TypeScript` `Hono` `PostgreSQL` `Playwright` `Groq API`
-
-> Prices are collected from publicly available retailer pages and may change depending on availability, updates, and retailer conditions.
-
----
-
-### 💬 [Real-time Chat](https://realtimechat-7bzvjz1jt-yesicavenialgos-projects.vercel.app/)
-
-**LIVE**
-
-A real-time chat platform with topic-based rooms, online users, reactions, persistent history, and WebSocket-powered updates.
-
-**[View live demo ↗](https://realtimechat-jpqphpnh8-yesicavenialgos-projects.vercel.app/)**
-
-`Next.js` `TypeScript` `Django Channels` `WebSockets` `PostgreSQL` `Docker`
-
----
-
-### 📚 [Recursos IA Argentina](https://recursos-ia-argentina-git-master-yesicavenialgos-projects.vercel.app/)
-
-**LIVE**
-
-A collaborative directory of free AI courses with user submissions and an admin review workflow.
-
-**[View live demo ↗](https://recursos-ia-argentina-git-master-yesicavenialgos-projects.vercel.app/)**
-
-`Next.js` `TypeScript` `Redux Toolkit` `Django REST Framework` `PostgreSQL` `Docker`
-
----
-
-### 🗺️ Mappi
-
-**IN DEVELOPMENT**
-
-A platform for discovering activities, events, and places for children in Buenos Aires, with plans to expand to other cities and regions.
-
-`Next.js` `TypeScript` `Django REST Framework` `PostGIS` `Redis` `n8n` `MapLibre`
-
-## Currently
-
-- Building and refining personal products
-- Exploring data, automation, and product development
-- Open to interesting collaborations and opportunities
+<p><strong>Interfaces</strong> &nbsp; React · TypeScript · Next.js · Tailwind CSS<br>
+<strong>APIs &amp; data</strong> &nbsp; Python · Django · Node.js · PostgreSQL · Supabase<br>
+<strong>Testing</strong> &nbsp; Jest · React Testing Library · Playwright<br>
+<strong>Deployment</strong> &nbsp; Docker · GitHub Actions · AWS EC2 &amp; S3 · nginx</p>
